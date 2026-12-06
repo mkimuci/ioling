@@ -74,6 +74,25 @@
   poc2: Salim Miah
   email2: smiah_bd@yahoo.com
 
+- iol_name: Belgium
+  official_name: Belgium
+  iso_2: BE
+  iso_3: BEL
+  iol_code: BEL
+  flag: be.png
+  selection_en: Belgian Linguistics Olympiad
+  selection_local: Olympiade belge de linguistique / Belgische Taalkunde Olympiade
+  abbreviation: 
+  link: https://cental.uclouvain.be/olympiad/
+  active: TRUE
+  accredit_in_progress: 
+  accredit: TRUE
+  footnote: 
+  poc: 
+  email: 
+  poc2: 
+  email2: 
+
 - iol_name: Brazil
   official_name: Brazil
   iso_2: BR
