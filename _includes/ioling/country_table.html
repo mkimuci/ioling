@@ -28,7 +28,7 @@
 			<td>{% if country_item.abbreviation %}
 				{{ country_item.abbreviation }}
 				{% endif %}</td>
-			<td>{% if country_item.email %}<a href="mailto:{{ country_item.email }}">✉️</a>{% endif %}</td>
+			<td>{% if country_item.email %}<a href="{% unless country_item.email contains "://" %}mailto:{% endunless %}{{ country_item.email }}">✉️</a>{% endif %}</td>
 			<td>{% if country_item.accredit_in_progress %}
 				⏳
 				{% else %}

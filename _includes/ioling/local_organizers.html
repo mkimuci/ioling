@@ -17,6 +17,6 @@ Below is the complete list of currently accredited countries and regions as of {
 <h3><a name="{{ country_item.iol_code }}" href="/results/{{ country_item.iol_code }}"><img class="tinyflag" alt="Flag" src="/images/flags/{{ country_item.flag }}" /> {{ country_item.iol_name }}</a></h3>
 {% if country_item.selection_local or country_item.selection_en %}* Team {{ country_item.iol_name }} is chosen through {% if country_item.abbreviation %}{{ country_item.abbreviation }}, {% endif %}{{ country_item.selection_en }}{% if country_item.selection_local %} ({{ country_item.selection_local }}){% endif %}.{% endif %}
 {% if country_item.link %}* Website: [Link]({{ country_item.link }}){% endif %}
-{% if country_item.poc %}* Contact: [{{ country_item.poc }}](mailto:{{ country_item.email }}){% if country_item.poc2 %}, [{{ country_item.poc2 }}](mailto:{{ country_item.email2 }}){% endif %}{% endif %}
+{% if country_item.poc %}* Contact: [{{ country_item.poc }}]({% unless country_item.email contains "://" %}mailto:{% endunless %}{{ country_item.email }}){% if country_item.poc2 %}, [{{ country_item.poc2 }}]({% unless country_item.email2 contains "://" %}mailto:{% endunless %}{{ country_item.email2 }}){% endif %}{% endif %}
 {% endif %}
 {% endfor %}
